@@ -22,6 +22,7 @@ All content published here is for educational purposes only.
 - Darkweblink.com - http://dwltorbltw3tdjskxn23j2mwz2f4q25j4ninl5bdvttiy4xb6cqzikid.onion
 - Hidden Wiki - http://bfbzii56g2brpsg3a6hng45noo4lnby3ux5sgvpd53dyzpu3cre35ryd.onion
   - http://nb5kedhw4zuhpz74znjx2ywqcwtnmyg2wbaameqvlsp7xwsvd4twuqqd.onion
+- - Rain Radio - http://6z6g6lv4v7xhupvtjvo4jockd4af5dn47nrxcexu475tbhiflx6ln6ad.onion
 - OnionLinks - http://s4k4ceiapwwgcm3mkb6e4diqecpo7kvdnfr5gg7sph7jjppqkvwwqtyd.onion
 - OnionShare - http://lldan5gahapx5k7iafb3s4ikijc4ni7gx5iywdflkba5y2ezyg6sjgyd.onion
 - Top Onion Sites - http://6ji7dfurszw7ymbkjrksyskgy5e4niuv4qvntoy5v766qplaqqppkqad.onion
@@ -75,7 +76,8 @@ All content published here is for educational purposes only.
 - The Tor Times - http://tortimeswqlzti2aqbjoieisne4ubyuoeiiugel2layyudcfrwln76qd.onion
 
 ## Protect yourself
-- The OPSEC Bible - http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/Nowhere/The-OPSEC-Bible
+- The OPSEC Bible - http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/
+  - http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/Nowhere/The-OPSEC-Bible
 - Debian - http://5ekxbftvqg26oir5wle3p27ax3wksbxcecnm6oemju7bjra2pn26s3qd.onion
 - Hardened BSD - http://lkiw4tmbudbr43hbyhm636sarn73vuow77czzohdbqdpjuq3vdzvenyd.onion
 - Qubes OS - http://qubesosfasa4zl44o4tws22di6kepyzfeqv3tg4e3ztknltfxqrymdad.onion
