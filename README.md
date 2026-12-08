@@ -68,6 +68,9 @@ All content published here is for educational purposes only.
   - Ebooks
     - Ten Arguments for Deleting your Social Media Accounts - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Guides/Ten%20Arguments%20For%20Deleting%20Your%20Social%20Media%20Accounts%20Right%20--%20by%20Jaron%20Lanier%20--%202018.pdf
     - The TRAGEDY of the EURO - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Economics/The%20Tragedy%20of%20the%20Euro%20-%20Philipp%20Bagus%20%281%29.pdf
+    - DIGITAL EXHAUST OPT OUT GUIDE - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Guides/Digital-Exhaust-Opt-Out-Guide-for-Law-Enforcement.pdf
+    - Extreme Privacy Mobile Devices - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Guides/Michael%20Bazzell%20-%20Extreme%20Privacy_%20Mobile%20Devices-Michael%20Bazzell%20(2023).pdf
+    - Twenty-Five Ways To Suppress Truth: The Rules of Disinformation - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Manipulation/25%20Ways%20To%20Suppress%20Truth%20-%20The%20Rules%20of%20Disinformation%20-%20Michael%20Sweeney.pdf
 
 ## News
 - BBC - https://www.bbcnewsd73hkzno2ini43t4gblxvycyac5aw4gnv7t2rccijh7745uqd.onion
@@ -81,6 +84,7 @@ All content published here is for educational purposes only.
 ## Protect yourself
 - The OPSEC Bible - http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/
   - http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/Nowhere/The-OPSEC-Bible
+- No Trace Project - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/notraceproject/index.html
 - Debian - http://5ekxbftvqg26oir5wle3p27ax3wksbxcecnm6oemju7bjra2pn26s3qd.onion
 - Hardened BSD - http://lkiw4tmbudbr43hbyhm636sarn73vuow77czzohdbqdpjuq3vdzvenyd.onion
 - Qubes OS - http://qubesosfasa4zl44o4tws22di6kepyzfeqv3tg4e3ztknltfxqrymdad.onion
