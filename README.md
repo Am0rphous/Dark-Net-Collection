@@ -65,7 +65,9 @@ All content published here is for educational purposes only.
   - Comic Book Library - http://nv3x2jozywh63fkohn5mwp2d73vasusjixn3im3ueof52fmbjsigw6ad.onion
   - Just Another Library - http://libraryfyuybp7oyidyya3ah5xvwgyx6weauoini7zyz555litmmumad.onion
   - Z-Library - http://zlibrary24tuxziyiyfr7zd46ytefdqbqd2axkmxm4o5374ptpc52fad.onion
-  - Ebook - Ten Arguments for Deleting your Social Media Accounts - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Guides/Ten%20Arguments%20For%20Deleting%20Your%20Social%20Media%20Accounts%20Right%20--%20by%20Jaron%20Lanier%20--%202018.pdf
+  - Ebooks
+    - Ten Arguments for Deleting your Social Media Accounts - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Guides/Ten%20Arguments%20For%20Deleting%20Your%20Social%20Media%20Accounts%20Right%20--%20by%20Jaron%20Lanier%20--%202018.pdf
+    - The TRAGEDY of the EURO - http://libraryhmny4k3t424tznkzs3776hkn3tw5wijt2bqjvavpwh4544mqd.onion/Economics/The%20Tragedy%20of%20the%20Euro%20-%20Philipp%20Bagus%20%281%29.pdf
 
 ## News
 - BBC - https://www.bbcnewsd73hkzno2ini43t4gblxvycyac5aw4gnv7t2rccijh7745uqd.onion
